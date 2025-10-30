@@ -1,0 +1,2 @@
+# StockPricesInsightGenerativeApplication
+Application for Stock Price Insights
